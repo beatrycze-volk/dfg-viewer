@@ -1,0 +1,1542 @@
+<mets:mets xmlns:mets="http://www.loc.gov/METS/"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xmlns:mods="http://www.loc.gov/mods/v3"
+           xmlns:dv="http://dfg-viewer.de/"
+           xmlns:xlink="http://www.w3.org/1999/xlink"
+           xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/mods.xsd http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd">
+   <mets:dmdSec ID="DMDLOG_0000">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Objects</mods:title>
+               </mods:titleInfo>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0001">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Hotel Karpfen in 1938-11-10</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">hotels (built public accommodations)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">SketchUp</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0002">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Urhaus</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat"/>
+               <mods:name type="personal">
+                  <mods:displayForm>Igor Bajena</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC0 1.0 Universal</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software"/>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0003">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the test in 2022-08-02</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">Single Built Works (hierarchy name)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Daniel Dworak</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">Universal (CC0 1.0)</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software"/>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0004">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the New Synagogue in Wroclaw in 1872</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Sima Agajew</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Archicad 22</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0005">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Hvizdets in 1800 — 1918</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Monika Popkiewicz</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Blender 3.1, 3ds Max 2019</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0006">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Połaniec in 1918 — 1939</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Adam Pawelczyk</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Blender 3.0</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0007">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Suchowola in 1847 — 1939</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Małgorzata Spierzak</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">SketchUp Pro 2019</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0008">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Volpa in 1929 — 1941</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Katarzyna Prokopiuk</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Rhino 6</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0009">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Worms Cathedral in 800</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">cathedrals (works by context)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Igor Bajena</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Archicad 24</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0010">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Kinga Wnęk</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Archicad 24</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0011">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Blender 3.0.0</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0012">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Irene Cazzaro</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY Attribution</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Rhino 5</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0013">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Ashmyany in 1918 — 1939</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Aleksandra Krawczyk</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">3DS Max</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0014">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Igor Bajena</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC0 1.0 Universal</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Archicad 25</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0015">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Irene Cazzaro</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC Attribution-NonCommercial</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Rhino 5, SketchUp 2017</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0016">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Former Synagoge in Mainz in 1853 — 1942</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat"/>
+               <mods:name type="personal">
+                  <mods:displayForm>Artur Sarnitz</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">SketchUp</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0017">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Former Synagoge in Mainz in 1853 — 1942</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat"/>
+               <mods:name type="personal">
+                  <mods:displayForm>Artur Sarnitz</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">SketchUp</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0018">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the New Synagogue in Wroclaw in 1872</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Sima Agajew</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Archicad 22</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0019">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Zabłudów Synagogue in 1925 — 1941</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Adam Bogumil</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Sketchup 2019</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0020">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Pilica in 1747 — 1945</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Wiktoria Gorzelewska</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">sketchup</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0021">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Olkieniki in 1800 — 1941</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Olga Ślepowrońska</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Archicad 25</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0022">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Gewürzdose Grillkrydder in 2022</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">Single Built Works (hierarchy name)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Samuel Glowka</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC0 1.0 Universal</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software"/>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0023">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Schusterleiste in 2022-06</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">Single Built Works (hierarchy name)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Samuel Glowka</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC0 1.0 Universal</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software"/>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0024">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Blender 3.0.0</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0025">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Blender 3.0.0</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0026">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Blender 3.0.0</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0027">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Blender 3.0.0</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0028">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Blender 3.0.0</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0029">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Blender 3.0.0</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0030">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Blender 3.0.0</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0031">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">SketchUp 2021 Pro</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0032">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">SketchUp 2021 Pro</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0033">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">SketchUp 2021 Pro</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0034">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">SketchUp 2021 Pro</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0035">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in Speyer in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Stefan Wetherington</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">SketchUp 2021 Pro</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0036">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Mainz Cathedral in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">cathedrals (works by context)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Sima Agajew, Sandy Schwarz</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Archicad 24</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0037">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Speyer Cathedral in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">cathedrals (works by context)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Sima Agajew</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software">Archicad 24</mods:note>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0038">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Worms Cathedral in 1250</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">cathedrals (works by context)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Kinga Wnęk</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">CC-BY-NC-SA Attribution-NonCommercial-ShareAlike</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software"/>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:dmdSec ID="DMDLOG_0039">
+      <mets:mdWrap MDTYPE="MODS">
+         <mets:xmlData>
+            <mods:mods>
+               <mods:titleInfo>
+                  <mods:title>3D Reconstruction of the Synagogue in przysucha in 2022-05-10</mods:title>
+               </mods:titleInfo>
+               <mods:identifier type="gettyaat">synagogues (buildings)</mods:identifier>
+               <mods:name type="personal">
+                  <mods:displayForm>Karol Argasiński</mods:displayForm>
+                  <mods:role>
+                     <mods:roleTerm authority="marcrelator" type="code">aut</mods:roleTerm>
+                  </mods:role>
+               </mods:name>
+               <mods:accessCondition type="use and reproduction">No Copyright – Non-Commercial Use only (NoC-NC)</mods:accessCondition>
+               <mods:physicalDescription>
+                  <mods:note type="software"/>
+               </mods:physicalDescription>
+            </mods:mods>
+         </mets:xmlData>
+      </mets:mdWrap>
+   </mets:dmdSec>
+   <mets:amdSec ID="AMD">
+      <mets:rightsMD ID="RIGHTS">
+         <mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVRIGHTS">
+            <mets:xmlData>
+               <dv:rights>
+                  <dv:owner>3D Repository</dv:owner>
+                  <dv:ownerLogo>http://dfg-viewer.de/fileadmin/_processed_/a/8/csm_HSM_Logo_T_schwarz_klein_bold_regular_d61a371993.jpg</dv:ownerLogo>
+                  <dv:ownerSiteURL>https://3d-repository.hs-mainz.de/</dv:ownerSiteURL>
+                  <dv:ownerContact>https://3d-repository.hs-mainz.de/contact</dv:ownerContact>
+               </dv:rights>
+            </mets:xmlData>
+         </mets:mdWrap>
+      </mets:rightsMD>
+      <mets:digiprovMD ID="DIGIPROV">
+         <mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVLINKS">
+            <mets:xmlData>
+               <dv:links>
+                  <dv:reference>https://3d-repository.hs-mainz.de/export_xml_multi</dv:reference>
+                  <dv:presentation>https://3d-repository.hs-mainz.de/</dv:presentation>
+               </dv:links>
+            </mets:xmlData>
+         </mets:mdWrap>
+      </mets:digiprovMD>
+   </mets:amdSec>
+   <mets:fileSec>
+      <mets:fileGrp USE="THUMBS">
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0001">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-03/Brand_12_ZIP/views/Brand_12_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0002">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-04/views/Urhaus_220311_ifc-export_5.ifc_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0003">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-08/views/snowman_0_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0004">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/CPDP_22_ZIP/views/CPDP_22_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0005">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/Sy_Gwozdziec_Model3D_ZIP/views/Sy_Gwozdziec_Model3D_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0006">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/Synagoga_Polaniec_Model3D_ZIP/views/Synagoga_Polaniec_Model3D_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0007">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/Sy_Suchowola_Model3D_ZIP/views/Sy_Suchowola_Model3D_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0008">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/Sy_Wolpa_Model3D_0_ZIP/views/Sy_Wolpa_Model3D_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0009">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/WO_800_Dom_220525_ZIP/views/WO_800_Dom_220525_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0010">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/reconstruction_02_model_01_TEST_ZIP/views/reconstruction_02_model_01_TEST_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0011">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/SynagogeSpeyerFinalWithoutLights_ZIP/views/SynagogeSpeyerFinalWithoutLights_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0012">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/speyer_synagogue_00_ZIP/views/speyer_synagogue_00_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0013">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/Sy_Oszmiana_Model3D_4_ZIP/views/Sy_Oszmiana_Model3D_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0014">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/220526_test_01_ZIP/views/220526_test_01_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0015">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/20220526_speyer_synagogue_ZIP/views/20220526_speyer_synagogue_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0016">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/Low_poly_Synagoge_Mainz_TEST_02_ZIP/views/Low_poly_Synagoge_Mainz_TEST_02_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0017">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/Low_poly_Synagoge_Mainz_TEST_03_ZIP/views/Low_poly_Synagoge_Mainz_TEST_03_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0018">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-05/bresya_cpdp_01_RAR/views/bresya_cpdp_01_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0019">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-06/Sy_Zabludow_model_skp_ZIP/views/Sy_Zabludow_model_skp_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0020">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-06/views/Sy_Pilica_Model3D_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0021">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-06/Sy_Olkieniki_Model_ZIP/views/Sy_Olkieniki_Model_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0022">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/thumbnail05.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0023">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/thumbnail01_1.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0024">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-06/SynagogeSpeyerFinalWavefront_ZIP/views/SynagogeSpeyerFinalWavefront_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0025">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-06/SynagogeSpeyerFinalCollada_ZIP/views/SynagogeSpeyerFinalCollada_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0026">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/thumbnail06.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0027">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-06/SynagogeSpeyerFinalUpload_ZIP/views/SynagogeSpeyerFinalUpload_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0028">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-06/SynagogeSpeyerFinalUploadSTL_ZIP/views/SynagogeSpeyerFinalUploadSTL_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0029">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-06/SynagogeSpeyerFinalUploadFBX_ZIP/views/SynagogeSpeyerFinalUploadFBX_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0030">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-06/SynagogeSpeyerFinalUploadGLB_ZIP/views/SynagogeSpeyerFinalUploadGLB_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0031">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/SpeyerSynagogeCityGMLSplitWallsDAE_ZIP/views/SpeyerSynagogeCityGMLSplitWallsDAE_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0032">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/thumbnail02_1.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0033">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/thumbnail06_0.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0034">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/SpeyerSynagogeCityGMLSplitWallsOBJ_ZIP/views/SpeyerSynagogeCityGMLSplitWallsOBJ_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0035">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/SpeyerSynagogeCityGMLSplitWallsSTL_ZIP/views/SpeyerSynagogeCityGMLSplitWallsSTL_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0036">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/MZ_1250_Dom_200507_ZIP/views/MZ_1250_Dom_200507_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0037">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/SP1200_Dom_for_presentation03_ZIP/views/SP1200_Dom_for_presentation03_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0038">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/2022-07/WO_1200_cathedral2_ZIP/views/WO_1200_cathedral2_side45.png.jpeg"/>
+         </mets:file>
+         <mets:file MIMETYPE="image/jpeg" ID="FILE_0039">
+            <mets:FLocat LOCTYPE="URL"
+                         xlink:href="https://3d-repository.hs-mainz.de/sites/default/files/styles/wisski_preview/public/modules/contrib/wisski/wisski_core/images/img_nopic.png.jpeg"/>
+         </mets:file>
+      </mets:fileGrp>
+   </mets:fileSec>
+   <mets:structMap TYPE="LOGICAL">
+      <mets:div ADMID="AMD"
+                DMDID="DMDLOG_0000"
+                ID="LOG_0000"
+                LABEL="3D Objects"
+                TYPE="collection">
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/240?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0001"
+                   ID="LOG_0001"
+                   LABEL="3D Reconstruction of the Hotel Karpfen in 1938-11-10">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/240?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/297?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0002"
+                   ID="LOG_0002"
+                   LABEL="3D Reconstruction of the Urhaus">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/297?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/394?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0003"
+                   ID="LOG_0003"
+                   LABEL="3D Reconstruction of the test in 2022-08-02">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/394?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/710?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0004"
+                   ID="LOG_0004"
+                   LABEL="3D Reconstruction of the New Synagogue in Wroclaw in 1872">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/710?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/744?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0005"
+                   ID="LOG_0005"
+                   LABEL="3D Reconstruction of the Synagogue in Hvizdets in 1800 — 1918">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/744?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/762?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0006"
+                   ID="LOG_0006"
+                   LABEL="3D Reconstruction of the Synagogue in Połaniec in 1918 — 1939">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/762?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/796?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0007"
+                   ID="LOG_0007"
+                   LABEL="3D Reconstruction of the Synagogue in Suchowola in 1847 — 1939">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/796?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/815?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0008"
+                   ID="LOG_0008"
+                   LABEL="3D Reconstruction of the Synagogue in Volpa in 1929 — 1941">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/815?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/944?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0009"
+                   ID="LOG_0009"
+                   LABEL="3D Reconstruction of the Worms Cathedral in 800">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/944?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/958?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0010"
+                   ID="LOG_0010"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/958?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/962?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0011"
+                   ID="LOG_0011"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/962?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/968?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0012"
+                   ID="LOG_0012"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/968?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1008?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0013"
+                   ID="LOG_0013"
+                   LABEL="3D Reconstruction of the Synagogue in Ashmyany in 1918 — 1939">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1008?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1030?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0014"
+                   ID="LOG_0014"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1030?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1036?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0015"
+                   ID="LOG_0015"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1036?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1062?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0016"
+                   ID="LOG_0016"
+                   LABEL="3D Reconstruction of the Former Synagoge in Mainz in 1853 — 1942">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1062?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1068?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0017"
+                   ID="LOG_0017"
+                   LABEL="3D Reconstruction of the Former Synagoge in Mainz in 1853 — 1942">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1068?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1094?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0018"
+                   ID="LOG_0018"
+                   LABEL="3D Reconstruction of the New Synagogue in Wroclaw in 1872">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1094?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1131?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0019"
+                   ID="LOG_0019"
+                   LABEL="3D Reconstruction of the Zabłudów Synagogue in 1925 — 1941">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1131?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1140?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0020"
+                   ID="LOG_0020"
+                   LABEL="3D Reconstruction of the Synagogue in Pilica in 1747 — 1945">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1140?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1191?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0021"
+                   ID="LOG_0021"
+                   LABEL="3D Reconstruction of the Synagogue in Olkieniki in 1800 — 1941">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1191?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1213?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0022"
+                   ID="LOG_0022"
+                   LABEL="3D Reconstruction of the Gewürzdose Grillkrydder in 2022">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1213?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1219?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0023"
+                   ID="LOG_0023"
+                   LABEL="3D Reconstruction of the Schusterleiste in 2022-06">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1219?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1229?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0024"
+                   ID="LOG_0024"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1229?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1237?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0025"
+                   ID="LOG_0025"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1237?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1245?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0026"
+                   ID="LOG_0026"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1245?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1253?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0027"
+                   ID="LOG_0027"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1253?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1261?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0028"
+                   ID="LOG_0028"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1261?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1269?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0029"
+                   ID="LOG_0029"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1269?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1277?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0030"
+                   ID="LOG_0030"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1277?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1321?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0031"
+                   ID="LOG_0031"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1321?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1328?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0032"
+                   ID="LOG_0032"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1328?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1336?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0033"
+                   ID="LOG_0033"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1336?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1345?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0034"
+                   ID="LOG_0034"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1345?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1357?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0035"
+                   ID="LOG_0035"
+                   LABEL="3D Reconstruction of the Synagogue in Speyer in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1357?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1368?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0036"
+                   ID="LOG_0036"
+                   LABEL="3D Reconstruction of the Mainz Cathedral in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1368?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1392?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0037"
+                   ID="LOG_0037"
+                   LABEL="3D Reconstruction of the Speyer Cathedral in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1392?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/1413?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0038"
+                   ID="LOG_0038"
+                   LABEL="3D Reconstruction of the Worms Cathedral in 1250">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/1413?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+         <mets:div TYPE="object"
+                   CONTENTIDS="https://3d-repository.hs-mainz.de/export_xml_single/565?page=0&amp;amp;_format=xml"
+                   DMDID="DMDLOG_0039"
+                   ID="LOG_0039"
+                   LABEL="3D Reconstruction of the Synagogue in przysucha in 2022-05-10">
+            <mets:mptr LOCTYPE="URL"
+                       xlink:href="https://3d-repository.hs-mainz.de/export_xml_single/565?page=0&amp;amp;_format=xml"/>
+         </mets:div>
+      </mets:div>
+   </mets:structMap>
+   <mets:structMap TYPE="PHYSICAL">
+      <mets:div ID="PHYS_0000" LABEL="3D Objects" TYPE="physSequence">
+         <mets:div ORDERLABEL="1" TYPE="object" ID="PHYS_0001" ORDER="1">
+            <mets:fptr FILEID="FILE_0001"/>
+         </mets:div>
+         <mets:div ORDERLABEL="2" TYPE="object" ID="PHYS_0002" ORDER="2">
+            <mets:fptr FILEID="FILE_0002"/>
+         </mets:div>
+         <mets:div ORDERLABEL="3" TYPE="object" ID="PHYS_0003" ORDER="3">
+            <mets:fptr FILEID="FILE_0003"/>
+         </mets:div>
+         <mets:div ORDERLABEL="4" TYPE="object" ID="PHYS_0004" ORDER="4">
+            <mets:fptr FILEID="FILE_0004"/>
+         </mets:div>
+         <mets:div ORDERLABEL="5" TYPE="object" ID="PHYS_0005" ORDER="5">
+            <mets:fptr FILEID="FILE_0005"/>
+         </mets:div>
+         <mets:div ORDERLABEL="6" TYPE="object" ID="PHYS_0006" ORDER="6">
+            <mets:fptr FILEID="FILE_0006"/>
+         </mets:div>
+         <mets:div ORDERLABEL="7" TYPE="object" ID="PHYS_0007" ORDER="7">
+            <mets:fptr FILEID="FILE_0007"/>
+         </mets:div>
+         <mets:div ORDERLABEL="8" TYPE="object" ID="PHYS_0008" ORDER="8">
+            <mets:fptr FILEID="FILE_0008"/>
+         </mets:div>
+         <mets:div ORDERLABEL="9" TYPE="object" ID="PHYS_0009" ORDER="9">
+            <mets:fptr FILEID="FILE_0009"/>
+         </mets:div>
+         <mets:div ORDERLABEL="10" TYPE="object" ID="PHYS_0010" ORDER="10">
+            <mets:fptr FILEID="FILE_0010"/>
+         </mets:div>
+         <mets:div ORDERLABEL="11" TYPE="object" ID="PHYS_0011" ORDER="11">
+            <mets:fptr FILEID="FILE_0011"/>
+         </mets:div>
+         <mets:div ORDERLABEL="12" TYPE="object" ID="PHYS_0012" ORDER="12">
+            <mets:fptr FILEID="FILE_0012"/>
+         </mets:div>
+         <mets:div ORDERLABEL="13" TYPE="object" ID="PHYS_0013" ORDER="13">
+            <mets:fptr FILEID="FILE_0013"/>
+         </mets:div>
+         <mets:div ORDERLABEL="14" TYPE="object" ID="PHYS_0014" ORDER="14">
+            <mets:fptr FILEID="FILE_0014"/>
+         </mets:div>
+         <mets:div ORDERLABEL="15" TYPE="object" ID="PHYS_0015" ORDER="15">
+            <mets:fptr FILEID="FILE_0015"/>
+         </mets:div>
+         <mets:div ORDERLABEL="16" TYPE="object" ID="PHYS_0016" ORDER="16">
+            <mets:fptr FILEID="FILE_0016"/>
+         </mets:div>
+         <mets:div ORDERLABEL="17" TYPE="object" ID="PHYS_0017" ORDER="17">
+            <mets:fptr FILEID="FILE_0017"/>
+         </mets:div>
+         <mets:div ORDERLABEL="18" TYPE="object" ID="PHYS_0018" ORDER="18">
+            <mets:fptr FILEID="FILE_0018"/>
+         </mets:div>
+         <mets:div ORDERLABEL="19" TYPE="object" ID="PHYS_0019" ORDER="19">
+            <mets:fptr FILEID="FILE_0019"/>
+         </mets:div>
+         <mets:div ORDERLABEL="20" TYPE="object" ID="PHYS_0020" ORDER="20">
+            <mets:fptr FILEID="FILE_0020"/>
+         </mets:div>
+         <mets:div ORDERLABEL="21" TYPE="object" ID="PHYS_0021" ORDER="21">
+            <mets:fptr FILEID="FILE_0021"/>
+         </mets:div>
+         <mets:div ORDERLABEL="22" TYPE="object" ID="PHYS_0022" ORDER="22">
+            <mets:fptr FILEID="FILE_0022"/>
+         </mets:div>
+         <mets:div ORDERLABEL="23" TYPE="object" ID="PHYS_0023" ORDER="23">
+            <mets:fptr FILEID="FILE_0023"/>
+         </mets:div>
+         <mets:div ORDERLABEL="24" TYPE="object" ID="PHYS_0024" ORDER="24">
+            <mets:fptr FILEID="FILE_0024"/>
+         </mets:div>
+         <mets:div ORDERLABEL="25" TYPE="object" ID="PHYS_0025" ORDER="25">
+            <mets:fptr FILEID="FILE_0025"/>
+         </mets:div>
+         <mets:div ORDERLABEL="26" TYPE="object" ID="PHYS_0026" ORDER="26">
+            <mets:fptr FILEID="FILE_0026"/>
+         </mets:div>
+         <mets:div ORDERLABEL="27" TYPE="object" ID="PHYS_0027" ORDER="27">
+            <mets:fptr FILEID="FILE_0027"/>
+         </mets:div>
+         <mets:div ORDERLABEL="28" TYPE="object" ID="PHYS_0028" ORDER="28">
+            <mets:fptr FILEID="FILE_0028"/>
+         </mets:div>
+         <mets:div ORDERLABEL="29" TYPE="object" ID="PHYS_0029" ORDER="29">
+            <mets:fptr FILEID="FILE_0029"/>
+         </mets:div>
+         <mets:div ORDERLABEL="30" TYPE="object" ID="PHYS_0030" ORDER="30">
+            <mets:fptr FILEID="FILE_0030"/>
+         </mets:div>
+         <mets:div ORDERLABEL="31" TYPE="object" ID="PHYS_0031" ORDER="31">
+            <mets:fptr FILEID="FILE_0031"/>
+         </mets:div>
+         <mets:div ORDERLABEL="32" TYPE="object" ID="PHYS_0032" ORDER="32">
+            <mets:fptr FILEID="FILE_0032"/>
+         </mets:div>
+         <mets:div ORDERLABEL="33" TYPE="object" ID="PHYS_0033" ORDER="33">
+            <mets:fptr FILEID="FILE_0033"/>
+         </mets:div>
+         <mets:div ORDERLABEL="34" TYPE="object" ID="PHYS_0034" ORDER="34">
+            <mets:fptr FILEID="FILE_0034"/>
+         </mets:div>
+         <mets:div ORDERLABEL="35" TYPE="object" ID="PHYS_0035" ORDER="35">
+            <mets:fptr FILEID="FILE_0035"/>
+         </mets:div>
+         <mets:div ORDERLABEL="36" TYPE="object" ID="PHYS_0036" ORDER="36">
+            <mets:fptr FILEID="FILE_0036"/>
+         </mets:div>
+         <mets:div ORDERLABEL="37" TYPE="object" ID="PHYS_0037" ORDER="37">
+            <mets:fptr FILEID="FILE_0037"/>
+         </mets:div>
+         <mets:div ORDERLABEL="38" TYPE="object" ID="PHYS_0038" ORDER="38">
+            <mets:fptr FILEID="FILE_0038"/>
+         </mets:div>
+         <mets:div ORDERLABEL="39" TYPE="object" ID="PHYS_0039" ORDER="39">
+            <mets:fptr FILEID="FILE_0039"/>
+         </mets:div>
+      </mets:div>
+   </mets:structMap>
+   <mets:structLink>
+      <mets:smLink xlink:to="PHYS_0001" xlink:from="LOG_0001"/>
+      <mets:smLink xlink:to="PHYS_0002" xlink:from="LOG_0002"/>
+      <mets:smLink xlink:to="PHYS_0003" xlink:from="LOG_0003"/>
+      <mets:smLink xlink:to="PHYS_0004" xlink:from="LOG_0004"/>
+      <mets:smLink xlink:to="PHYS_0005" xlink:from="LOG_0005"/>
+      <mets:smLink xlink:to="PHYS_0006" xlink:from="LOG_0006"/>
+      <mets:smLink xlink:to="PHYS_0007" xlink:from="LOG_0007"/>
+      <mets:smLink xlink:to="PHYS_0008" xlink:from="LOG_0008"/>
+      <mets:smLink xlink:to="PHYS_0009" xlink:from="LOG_0009"/>
+      <mets:smLink xlink:to="PHYS_0010" xlink:from="LOG_0010"/>
+      <mets:smLink xlink:to="PHYS_0011" xlink:from="LOG_0011"/>
+      <mets:smLink xlink:to="PHYS_0012" xlink:from="LOG_0012"/>
+      <mets:smLink xlink:to="PHYS_0013" xlink:from="LOG_0013"/>
+      <mets:smLink xlink:to="PHYS_0014" xlink:from="LOG_0014"/>
+      <mets:smLink xlink:to="PHYS_0015" xlink:from="LOG_0015"/>
+      <mets:smLink xlink:to="PHYS_0016" xlink:from="LOG_0016"/>
+      <mets:smLink xlink:to="PHYS_0017" xlink:from="LOG_0017"/>
+      <mets:smLink xlink:to="PHYS_0018" xlink:from="LOG_0018"/>
+      <mets:smLink xlink:to="PHYS_0019" xlink:from="LOG_0019"/>
+      <mets:smLink xlink:to="PHYS_0020" xlink:from="LOG_0020"/>
+      <mets:smLink xlink:to="PHYS_0021" xlink:from="LOG_0021"/>
+      <mets:smLink xlink:to="PHYS_0022" xlink:from="LOG_0022"/>
+      <mets:smLink xlink:to="PHYS_0023" xlink:from="LOG_0023"/>
+      <mets:smLink xlink:to="PHYS_0024" xlink:from="LOG_0024"/>
+      <mets:smLink xlink:to="PHYS_0025" xlink:from="LOG_0025"/>
+      <mets:smLink xlink:to="PHYS_0026" xlink:from="LOG_0026"/>
+      <mets:smLink xlink:to="PHYS_0027" xlink:from="LOG_0027"/>
+      <mets:smLink xlink:to="PHYS_0028" xlink:from="LOG_0028"/>
+      <mets:smLink xlink:to="PHYS_0029" xlink:from="LOG_0029"/>
+      <mets:smLink xlink:to="PHYS_0030" xlink:from="LOG_0030"/>
+      <mets:smLink xlink:to="PHYS_0031" xlink:from="LOG_0031"/>
+      <mets:smLink xlink:to="PHYS_0032" xlink:from="LOG_0032"/>
+      <mets:smLink xlink:to="PHYS_0033" xlink:from="LOG_0033"/>
+      <mets:smLink xlink:to="PHYS_0034" xlink:from="LOG_0034"/>
+      <mets:smLink xlink:to="PHYS_0035" xlink:from="LOG_0035"/>
+      <mets:smLink xlink:to="PHYS_0036" xlink:from="LOG_0036"/>
+      <mets:smLink xlink:to="PHYS_0037" xlink:from="LOG_0037"/>
+      <mets:smLink xlink:to="PHYS_0038" xlink:from="LOG_0038"/>
+      <mets:smLink xlink:to="PHYS_0039" xlink:from="LOG_0039"/>
+   </mets:structLink>
+</mets:mets>
